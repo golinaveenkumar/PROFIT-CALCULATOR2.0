@@ -185,7 +185,7 @@
 
       const blob = new Blob([csv], { type: 'text/csv' });
       const link = document.createElement("a");
-      link.href = URL.createObjectURL(blob);
+      link.href = URL.createObjectURL(blob);ś
       link.download = "sales_records.csv";
       link.click();
     }
